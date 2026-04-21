@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="IRCTCFlightSearchAutomation(failed)">
+    <classes>
+      <class name="tests.FlightSearchTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="teardown"/>
+          <include name="searchFlights"/>
+        </methods>
+      </class> <!-- tests.FlightSearchTest -->
+      <class name="tests.VerifyFieldValueTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="teardown"/>
+          <include name="VerifyOriginAndDestinationName"/>
+        </methods>
+      </class> <!-- tests.VerifyFieldValueTest -->
+      <class name="tests.FlightCountTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="teardown"/>
+          <include name="getCount"/>
+        </methods>
+      </class> <!-- tests.FlightCountTest -->
+      <class name="tests.LandingPageTest">
+        <methods>
+          <include name="verifyLandingPage"/>
+          <include name="setUp"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- tests.LandingPageTest -->
+    </classes>
+  </test> <!-- IRCTCFlightSearchAutomation(failed) -->
+</suite> <!-- Failed suite [Default Suite] -->

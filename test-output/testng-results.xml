@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Landing Page Verification Successfull]]>
+    </line>
+    <line>
+      <![CDATA[Created Search Flights]]>
+    </line>
+    <line>
+      <![CDATA[Field Value Verification Complete]]>
+    </line>
+    <line>
+      <![CDATA[Getting Total Flights]]>
+    </line>
+    <line>
+      <![CDATA[Available Flights ScreenShot]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-04-21T09:58:00 IST" name="Default Suite" finished-at="2026-04-21T09:58:06 IST" duration-ms="6243">
+    <groups>
+    </groups>
+    <test started-at="2026-04-21T09:58:00 IST" name="IRCTCFlightSearchAutomation" finished-at="2026-04-21T09:58:06 IST" duration-ms="6243">
+      <class name="tests.LandingPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LandingPageTest@79079097]" started-at="2026-04-21T09:57:51 IST" name="setUp" finished-at="2026-04-21T09:58:00 IST" duration-ms="9000" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyLandingPage()[pri:1, instance:tests.LandingPageTest@79079097]" started-at="2026-04-21T09:58:00 IST" name="verifyLandingPage" finished-at="2026-04-21T09:58:00 IST" duration-ms="93" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Landing Page Verification Successfull]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyLandingPage -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.LandingPageTest@79079097]" started-at="2026-04-21T09:58:06 IST" name="teardown" finished-at="2026-04-21T09:58:18 IST" duration-ms="11582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.LandingPageTest -->
+      <class name="tests.FlightSearchTest">
+        <test-method signature="searchFlights()[pri:2, instance:tests.FlightSearchTest@302552ec]" started-at="2026-04-21T09:58:00 IST" name="searchFlights" finished-at="2026-04-21T09:58:03 IST" duration-ms="2578" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Created Search Flights]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- searchFlights -->
+      </class> <!-- tests.FlightSearchTest -->
+      <class name="tests.FlightCountTest">
+        <test-method signature="getCount()[pri:4, instance:tests.FlightCountTest@367ffa75]" started-at="2026-04-21T09:58:05 IST" name="getCount" finished-at="2026-04-21T09:58:06 IST" depends-on-methods="searchFlights" duration-ms="798" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Getting Total Flights]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- getCount -->
+      </class> <!-- tests.FlightCountTest -->
+      <class name="tests.VerifyFieldValueTest">
+        <test-method signature="VerifyOriginAndDestinationName()[pri:3, instance:tests.VerifyFieldValueTest@2cd76f31]" started-at="2026-04-21T09:58:03 IST" name="VerifyOriginAndDestinationName" finished-at="2026-04-21T09:58:05 IST" depends-on-methods="searchFlights" duration-ms="2310" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Field Value Verification Complete]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- VerifyOriginAndDestinationName -->
+      </class> <!-- tests.VerifyFieldValueTest -->
+      <class name="tests.ScreenShotTest">
+        <test-method signature="validateScreenShot()[pri:5, instance:tests.ScreenShotTest@49438269]" started-at="2026-04-21T09:58:06 IST" name="validateScreenShot" finished-at="2026-04-21T09:58:06 IST" depends-on-methods="searchFlights" duration-ms="309" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Available Flights ScreenShot]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- validateScreenShot -->
+      </class> <!-- tests.ScreenShotTest -->
+    </test> <!-- IRCTCFlightSearchAutomation -->
+  </suite> <!-- Default Suite -->
+</testng-results>

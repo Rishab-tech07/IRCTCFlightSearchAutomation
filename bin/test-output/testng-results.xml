@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-01T09:03:12 IST" name="Default Suite" finished-at="2026-04-01T09:03:42 IST" duration-ms="30024">
+    <groups>
+    </groups>
+    <test started-at="2026-04-01T09:03:12 IST" name="IRCTCFlightSearchAutomation" finished-at="2026-04-01T09:03:42 IST" duration-ms="30024">
+      <class name="tests.FlightSearchTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FlightSearchTest@dd8ba08]" started-at="2026-04-01T09:03:12 IST" name="setUp" finished-at="2026-04-01T09:03:25 IST" duration-ms="12455" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchFlights()[pri:0, instance:tests.FlightSearchTest@dd8ba08]" started-at="2026-04-01T09:03:25 IST" name="searchFlights" finished-at="2026-04-01T09:03:32 IST" duration-ms="7137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchFlights -->
+        <test-method is-config="true" signature="tearUp()[pri:0, instance:tests.FlightSearchTest@dd8ba08]" started-at="2026-04-01T09:03:32 IST" name="tearUp" finished-at="2026-04-01T09:03:42 IST" duration-ms="10357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearUp -->
+      </class> <!-- tests.FlightSearchTest -->
+    </test> <!-- IRCTCFlightSearchAutomation -->
+  </suite> <!-- Default Suite -->
+</testng-results>

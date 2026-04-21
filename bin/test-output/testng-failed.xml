@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="IRCTCFlightSearchAutomation(failed)">
+    <classes>
+      <class name="tests.FlightSearchTest">
+        <methods>
+          <include name="searchFlights"/>
+          <include name="setUp"/>
+          <include name="tearUp"/>
+        </methods>
+      </class> <!-- tests.FlightSearchTest -->
+    </classes>
+  </test> <!-- IRCTCFlightSearchAutomation(failed) -->
+</suite> <!-- Failed suite [Default Suite] -->
