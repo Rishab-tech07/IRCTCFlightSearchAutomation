@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="IRCTCFlightSearchAutomation(failed)">
     <classes>
-      <class name="tests.FlightSearchTest">
+      <class name="tests.LandingPageTest">
         <methods>
           <include name="setUp"/>
+          <include name="verifyLandingPage"/>
           <include name="teardown"/>
-          <include name="searchFlights"/>
         </methods>
-      </class> <!-- tests.FlightSearchTest -->
+      </class> <!-- tests.LandingPageTest -->
       <class name="tests.VerifyFieldValueTest">
         <methods>
           <include name="setUp"/>
@@ -24,13 +24,20 @@
           <include name="getCount"/>
         </methods>
       </class> <!-- tests.FlightCountTest -->
-      <class name="tests.LandingPageTest">
+      <class name="tests.FlightSearchTest">
         <methods>
-          <include name="verifyLandingPage"/>
           <include name="setUp"/>
           <include name="teardown"/>
+          <include name="searchFlights"/>
         </methods>
-      </class> <!-- tests.LandingPageTest -->
+      </class> <!-- tests.FlightSearchTest -->
+      <class name="tests.ScreenShotTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="teardown"/>
+          <include name="validateScreenShot"/>
+        </methods>
+      </class> <!-- tests.ScreenShotTest -->
     </classes>
   </test> <!-- IRCTCFlightSearchAutomation(failed) -->
 </suite> <!-- Failed suite [Default Suite] -->
